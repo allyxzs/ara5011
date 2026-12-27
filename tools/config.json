@@ -1,0 +1,33 @@
+{
+ "n": 5011,
+ "name": "Authorial Comics Organizer",
+ "function": "authorial comics organizer with cards, collections, records and shared responsibilities",
+ "palette": "#fffffc",
+ "layout": "atelier",
+ "port": 50110,
+ "defaults": [
+  20.0,
+  5.0,
+  2.0,
+  8.0
+ ],
+ "result": [
+  15.0,
+  1.88,
+  20.0,
+  25.0
+ ],
+ "inputs": [
+  "Items to organize (comic pages)",
+  "Already organized",
+  "Organized per week",
+  "Weeks available"
+ ],
+ "outputs": [
+  "Still to organize",
+  "Needed per week",
+  "Projected organized",
+  "Progress so far (%)"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><rect x=\"24\" y=\"22\" width=\"72\" height=\"76\" rx=\"6\" fill=\"none\" stroke=\"#fffffc\" stroke-width=\"6\"/><path d=\"M24 58 h72 M60 22 v36 M42 58 v40\" stroke=\"#fffffc\" stroke-width=\"5\"/><circle cx=\"42\" cy=\"40\" r=\"7\" fill=\"#fffffc\"/></svg>"
+}
